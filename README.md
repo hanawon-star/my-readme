@@ -15,9 +15,9 @@
 - 20712 김민겸: 나는 군인이 꿈이여 자국 정찰 항법 위성을 보호하기 위해 이 주제를 선정했다.
 
 ## 데이터
-- 출처(주소):https://www.kasi.re.kr/publication/post/newsMaterial/32315 (한국 천문 연구원) https://ourworldindata.org/grapher/low-earth-orbits-objects?time=1958..2025 (our world in data) https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit (our world in data) https://my-the-problem-of-space-debris-mzkttezsmoqld4gwgrcalu.streamlit.app/
-- 기간·행 수·열 수:
-- 사용한 열:
+- 출처(주소):https://www.kasi.re.kr/publication/post/newsMaterial/32315 (한국 천문 연구원) https://ourworldindata.org/grapher/low-earth-orbits-objects?time=1958..2025 (our world in data) https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit (our world in data) https://my-the-problem-of-space-debris-mzkttezsmoqld4gwgrcalu.streamlit.app/  https://my-the-problem-of-space-debris-2-47gprl8znrpkzqg6laqdv8.streamlit.app/
+- 기간·행 수·열 수:1980~2022년 / 병합 후 약 42행(전처리 전 68행) / 6열
+- 사용한 열:Year(연도), Debris_Count(우주 쓰레기 수), Cost_Per_Kg(평균 발사 단가), Extra_Mass_kg(추가 방호·연료 질량), Payload_Efficiency_Pct(임무 탑재 효율), Debris_Penalty_Cost_M(추가 발사 비용)
 - 개인 단위 정보 없음 확인: 아니요
 
 ## 방법
@@ -57,4 +57,4 @@
 code/main.py 실행. 필요한 라이브러리는 requirements.txt.
 
 ## 배포(선택)
-스트림릿 주소:https://my-the-problem-of-space-debris-mzkttezsmoqld4gwgrcalu.streamlit.app/
+스트림릿 주소:https://my-the-problem-of-space-debris-mzkttezsmoqld4gwgrcalu.streamlit.app/  https://my-the-problem-of-space-debris-2-47gprl8znrpkzqg6laqdv8.streamlit.app/
