@@ -18,7 +18,7 @@
 - 출처(주소):https://www.kasi.re.kr/publication/post/newsMaterial/32315 (한국 천문 연구원) https://ourworldindata.org/grapher/low-earth-orbits-objects?time=1958..2025 (our world in data) https://ourworldindata.org/grapher/cost-space-launches-low-earth-orbit (our world in data) https://my-the-problem-of-space-debris-mzkttezsmoqld4gwgrcalu.streamlit.app/
 - 기간·행 수·열 수:
 - 사용한 열:
-- 개인 단위 정보 없음 확인: 예 / 아니요
+- 개인 단위 정보 없음 확인: 아니요
 
 ## 방법
 회귀 · 군집 · 연관 중 하나. 왜 이 방법인지 한두 문장.
@@ -42,8 +42,9 @@
 - 진로 분야:
 
 ## 느끼고 배운 점 (AI 활용 · 데이터 분석)
-- 20203 김도윤:
-- 20211 박서연:
+- 20720 유재건:
+- 20711 김도건:
+- 20712 김민겸:
 
 ## 생성형 AI 활용 명시
 - 사용한 AI 모델(이름과 버전):
