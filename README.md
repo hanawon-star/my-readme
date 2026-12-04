@@ -60,3 +60,5 @@ code/main.py 실행. 필요한 라이브러리는 requirements.txt.
 
 ## 배포(선택)
 스트림릿 주소:https://my-the-problem-of-space-debris-mzkttezsmoqld4gwgrcalu.streamlit.app/  https://my-the-problem-of-space-debris-2-47gprl8znrpkzqg6laqdv8.streamlit.app/
+[20720 유재건 - 학급_주제 우주 쓰레기가 증가하면 군사 위성의 경제성이 줄어들까(20711 김도건 20712 김민겸).pdf](https://github.com/user-attachments/files/35853740/20720.-._.20711.20712.pdf)
+
